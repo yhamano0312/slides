@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 176" width="960" height="176">
 <defs><marker id="ah" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="16" refY="9" orient="auto"><path d="M0,0 L18,9 L0,18 z" fill="#5b6370"/></marker></defs>
-<rect x="40" y="40" width="240" height="96" rx="14" fill="#ffffff" stroke="#5b6370" stroke-width="2"/><text x="160.0" y="98.0" text-anchor="middle" font-size="28" font-weight="700" fill="#2b2f36" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">アプリのエラー</text>
+<rect x="40" y="40" width="240" height="96" rx="14" fill="#ffffff" stroke="#5b6370" stroke-width="2"/><text x="160.0" y="81" text-anchor="middle" font-size="22" font-weight="700" fill="#2b2f36" font-family="'Hiragino Sans','Noto Sans JP',sans-serif"><tspan x="160.0">アプリケーションの</tspan><tspan x="160.0" dy="30">エラー</tspan></text>
 <line x1="288" y1="88.0" x2="332" y2="88.0" stroke="#5b6370" stroke-width="4" marker-end="url(#ah)"/>
 <rect x="340" y="40" width="240" height="96" rx="14" fill="#3b4452" stroke="none"/><text x="460.0" y="98.0" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="'Hiragino Sans','Noto Sans JP',sans-serif">アラート</text>
 <line x1="588" y1="88.0" x2="632" y2="88.0" stroke="#5b6370" stroke-width="4" marker-end="url(#ah)"/>
